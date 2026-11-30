@@ -146,68 +146,76 @@ BEGIN_MESSAGE_MAP(CEntornV3DView, CView)
 	ON_COMMAND(ID_TRANSFORMA_MOBIL_EIXZ, &CEntornV3DView::OnTransformaMobilEixZ)
 	ON_UPDATE_COMMAND_UI(ID_TRANSFORMA_MOBIL_EIXZ, &CEntornV3DView::OnUpdateTransformaMobilEixZ)
 	ON_COMMAND(ID_OCULTACIONS_FRONT_FACES, &CEntornV3DView::OnOcultacionsFrontFaces)
-		ON_UPDATE_COMMAND_UI(ID_OCULTACIONS_FRONT_FACES, &CEntornV3DView::OnUpdateOcultacionsFrontFaces)
-		ON_COMMAND(ID_OCULTACIONS_TEST_VIS, &CEntornV3DView::OnOcultacionsTestVis)
-		ON_UPDATE_COMMAND_UI(ID_OCULTACIONS_TEST_VIS, &CEntornV3DView::OnUpdateOcultacionsTestVis)
-		ON_COMMAND(ID_OCULTACIONS_ZBUFFER, &CEntornV3DView::OnOcultacionsZBuffer)
-		ON_UPDATE_COMMAND_UI(ID_OCULTACIONS_ZBUFFER, &CEntornV3DView::OnUpdateOcultacionsZBuffer)
-		ON_COMMAND(ID_ILUMINACIO_LLUM_FIXE, &CEntornV3DView::OnIluminacioLlumFixe)
-		ON_UPDATE_COMMAND_UI(ID_ILUMINACIO_LLUM_FIXE, &CEntornV3DView::OnUpdateIluminacioLlumFixe)
-		ON_COMMAND(ID_ILUMINACIO_BOTH_SIDES, &CEntornV3DView::OnIluminacioBothSides)
-		ON_UPDATE_COMMAND_UI(ID_ILUMINACIO_BOTH_SIDES, &CEntornV3DView::OnUpdateIluminacioBothSides)
-		ON_COMMAND(ID_ILUMINACIO_PUNTS, &CEntornV3DView::OnIluminacioPunts)
-		ON_UPDATE_COMMAND_UI(ID_ILUMINACIO_PUNTS, &CEntornV3DView::OnUpdateIluminacioPunts)
-		ON_COMMAND(ID_ILUMINACIO_FILFERROS, &CEntornV3DView::OnIluminacioFilferros)
-		ON_UPDATE_COMMAND_UI(ID_ILUMINACIO_FILFERROS, &CEntornV3DView::OnUpdateIluminacioFilferros)
-		ON_COMMAND(ID_ILUMINACIO_PLANA, &CEntornV3DView::OnIluminacioPlana)
-		ON_UPDATE_COMMAND_UI(ID_ILUMINACIO_PLANA, &CEntornV3DView::OnUpdateIluminacioPlana)
-		ON_COMMAND(ID_ILUMINACIO_SUAU, &CEntornV3DView::OnIluminacioSuau)
-		ON_UPDATE_COMMAND_UI(ID_ILUMINACIO_SUAU, &CEntornV3DView::OnUpdateIluminacioSuau)
-		ON_COMMAND(ID_MATERIAL_EMISSIO, &CEntornV3DView::OnMaterialEmissio)
-		ON_UPDATE_COMMAND_UI(ID_MATERIAL_EMISSIO, &CEntornV3DView::OnUpdateMaterialEmissio)
-		ON_COMMAND(ID_MATERIAL_AMBIENT, &CEntornV3DView::OnMaterialAmbient)
-		ON_UPDATE_COMMAND_UI(ID_MATERIAL_AMBIENT, &CEntornV3DView::OnUpdateMaterialAmbient)
-		ON_COMMAND(ID_MATERIAL_DIFUSA, &CEntornV3DView::OnMaterialDifusa)
-		ON_UPDATE_COMMAND_UI(ID_MATERIAL_DIFUSA, &CEntornV3DView::OnUpdateMaterialDifusa)
-		ON_COMMAND(ID_MATERIAL_ESPECULAR, &CEntornV3DView::OnMaterialEspecular)
-		ON_UPDATE_COMMAND_UI(ID_MATERIAL_ESPECULAR, &CEntornV3DView::OnUpdateMaterialEspecular)
-		ON_COMMAND(ID_ILUMINACIO_TEXTURES, &CEntornV3DView::OnIluminacioTextures)
-		ON_UPDATE_COMMAND_UI(ID_ILUMINACIO_TEXTURES, &CEntornV3DView::OnUpdateIluminacioTextures)
-		ON_COMMAND(ID_TEXTURA_FITXER_IMATGE, &CEntornV3DView::OnTexturaFitxerImatge)
-		ON_UPDATE_COMMAND_UI(ID_TEXTURA_FITXER_IMATGE, &CEntornV3DView::OnUpdateTexturaFitxerImatge)
-		ON_COMMAND(ID_LLUMS_LLUM_AMBIENT, &CEntornV3DView::OnLlumsLlumAmbient)
-		ON_UPDATE_COMMAND_UI(ID_LLUMS_LLUM_AMBIENT, &CEntornV3DView::OnUpdateLlumsLlumAmbient)
-		ON_COMMAND(ID_LLUMS_LLUM0, &CEntornV3DView::OnLlumsLlum0)
-		ON_UPDATE_COMMAND_UI(ID_LLUMS_LLUM0, &CEntornV3DView::OnUpdateLlumsLlum0)
-		ON_COMMAND(ID_LLUMS_LLUM1, &CEntornV3DView::OnLlumsLlum1)
-		ON_UPDATE_COMMAND_UI(ID_LLUMS_LLUM1, &CEntornV3DView::OnUpdateLlumsLlum1)
-		ON_COMMAND(ID_LLUMS_LLUM2, &CEntornV3DView::OnLlumsLlum2)
-		ON_UPDATE_COMMAND_UI(ID_LLUMS_LLUM2, &CEntornV3DView::OnUpdateLlumsLlum2)
-		ON_COMMAND(ID_LLUMS_LLUM3, &CEntornV3DView::OnLlumsLlum3)
-		ON_UPDATE_COMMAND_UI(ID_LLUMS_LLUM3, &CEntornV3DView::OnUpdateLlumsLlum3)
-		ON_COMMAND(ID_LLUMS_LLUM4, &CEntornV3DView::OnLlumsLlum4)
-		ON_UPDATE_COMMAND_UI(ID_LLUMS_LLUM4, &CEntornV3DView::OnUpdateLlumsLlum4)
-		ON_COMMAND(ID_LLUMS_LLUM5, &CEntornV3DView::OnLlumsLlum5)
-		ON_UPDATE_COMMAND_UI(ID_LLUMS_LLUM5, &CEntornV3DView::OnUpdateLlumsLlum5)
-		ON_COMMAND(ID_SHADERS_SENSE, &CEntornV3DView::OnShadersSense)
-		ON_UPDATE_COMMAND_UI(ID_SHADERS_SENSE, &CEntornV3DView::OnUpdateShadersSense)
-		ON_COMMAND(ID_SHADER_GOURAUD, &CEntornV3DView::OnShaderGouraud)
-		ON_UPDATE_COMMAND_UI(ID_SHADER_GOURAUD, &CEntornV3DView::OnUpdateShaderGouraud)
-		ON_COMMAND(ID_SHADER_PHONG, &CEntornV3DView::OnShaderPhong)
-		ON_UPDATE_COMMAND_UI(ID_SHADER_PHONG, &CEntornV3DView::OnUpdateShaderPhong)
-		ON_COMMAND(ID_SHADER_LOAD_FILES, &CEntornV3DView::OnShaderLoadFiles)
-		ON_UPDATE_COMMAND_UI(ID_SHADER_LOAD_FILES, &CEntornV3DView::OnUpdateShaderLoadFiles)
-		ON_COMMAND(ID_OBJECTE_ESCENA_LOXODROMA, &CEntornV3DView::OnObjecteEscenaLoxodroma)
-		ON_UPDATE_COMMAND_UI(ID_OBJECTE_ESCENA_LOXODROMA, &CEntornV3DView::OnUpdateObjecteEscenaLoxodroma)
-		ON_COMMAND(ID_OBJECTE_PAISATGE, &CEntornV3DView::OnObjectePaisatge)
-		ON_UPDATE_COMMAND_UI(ID_OBJECTE_PAISATGE, &CEntornV3DView::OnUpdateObjectePaisatge)
-		ON_COMMAND(ID_PROJECCIO_ORTOGRAFICA, &CEntornV3DView::OnProjeccioOrtografica)
-		ON_UPDATE_COMMAND_UI(ID_PROJECCIO_ORTOGRAFICA, &CEntornV3DView::OnUpdateProjeccioOrtografica)
-		ON_COMMAND(ID_PROJECCIO_AXONOMETRICA, &CEntornV3DView::OnProjeccioAxonometrica)
-		ON_UPDATE_COMMAND_UI(ID_PROJECCIO_AXONOMETRICA, &CEntornV3DView::OnUpdateProjeccioAxonometrica)
-		ON_COMMAND(ID_OBJECTE_RESPALL, &CEntornV3DView::OnObjecteRespall)
-		ON_UPDATE_COMMAND_UI(ID_OBJECTE_RESPALL, &CEntornV3DView::OnUpdateObjecteRespall)
-		END_MESSAGE_MAP()
+	ON_UPDATE_COMMAND_UI(ID_OCULTACIONS_FRONT_FACES, &CEntornV3DView::OnUpdateOcultacionsFrontFaces)
+	ON_COMMAND(ID_OCULTACIONS_TEST_VIS, &CEntornV3DView::OnOcultacionsTestVis)
+	ON_UPDATE_COMMAND_UI(ID_OCULTACIONS_TEST_VIS, &CEntornV3DView::OnUpdateOcultacionsTestVis)
+	ON_COMMAND(ID_OCULTACIONS_ZBUFFER, &CEntornV3DView::OnOcultacionsZBuffer)
+	ON_UPDATE_COMMAND_UI(ID_OCULTACIONS_ZBUFFER, &CEntornV3DView::OnUpdateOcultacionsZBuffer)
+	ON_COMMAND(ID_ILUMINACIO_LLUM_FIXE, &CEntornV3DView::OnIluminacioLlumFixe)
+	ON_UPDATE_COMMAND_UI(ID_ILUMINACIO_LLUM_FIXE, &CEntornV3DView::OnUpdateIluminacioLlumFixe)
+	ON_COMMAND(ID_ILUMINACIO_BOTH_SIDES, &CEntornV3DView::OnIluminacioBothSides)
+	ON_UPDATE_COMMAND_UI(ID_ILUMINACIO_BOTH_SIDES, &CEntornV3DView::OnUpdateIluminacioBothSides)
+	ON_COMMAND(ID_ILUMINACIO_PUNTS, &CEntornV3DView::OnIluminacioPunts)
+	ON_UPDATE_COMMAND_UI(ID_ILUMINACIO_PUNTS, &CEntornV3DView::OnUpdateIluminacioPunts)
+	ON_COMMAND(ID_ILUMINACIO_FILFERROS, &CEntornV3DView::OnIluminacioFilferros)
+	ON_UPDATE_COMMAND_UI(ID_ILUMINACIO_FILFERROS, &CEntornV3DView::OnUpdateIluminacioFilferros)
+	ON_COMMAND(ID_ILUMINACIO_PLANA, &CEntornV3DView::OnIluminacioPlana)
+	ON_UPDATE_COMMAND_UI(ID_ILUMINACIO_PLANA, &CEntornV3DView::OnUpdateIluminacioPlana)
+	ON_COMMAND(ID_ILUMINACIO_SUAU, &CEntornV3DView::OnIluminacioSuau)
+	ON_UPDATE_COMMAND_UI(ID_ILUMINACIO_SUAU, &CEntornV3DView::OnUpdateIluminacioSuau)
+	ON_COMMAND(ID_MATERIAL_EMISSIO, &CEntornV3DView::OnMaterialEmissio)
+	ON_UPDATE_COMMAND_UI(ID_MATERIAL_EMISSIO, &CEntornV3DView::OnUpdateMaterialEmissio)
+	ON_COMMAND(ID_MATERIAL_AMBIENT, &CEntornV3DView::OnMaterialAmbient)
+	ON_UPDATE_COMMAND_UI(ID_MATERIAL_AMBIENT, &CEntornV3DView::OnUpdateMaterialAmbient)
+	ON_COMMAND(ID_MATERIAL_DIFUSA, &CEntornV3DView::OnMaterialDifusa)
+	ON_UPDATE_COMMAND_UI(ID_MATERIAL_DIFUSA, &CEntornV3DView::OnUpdateMaterialDifusa)
+	ON_COMMAND(ID_MATERIAL_ESPECULAR, &CEntornV3DView::OnMaterialEspecular)
+	ON_UPDATE_COMMAND_UI(ID_MATERIAL_ESPECULAR, &CEntornV3DView::OnUpdateMaterialEspecular)
+	ON_COMMAND(ID_ILUMINACIO_TEXTURES, &CEntornV3DView::OnIluminacioTextures)
+	ON_UPDATE_COMMAND_UI(ID_ILUMINACIO_TEXTURES, &CEntornV3DView::OnUpdateIluminacioTextures)
+	ON_COMMAND(ID_TEXTURA_FITXER_IMATGE, &CEntornV3DView::OnTexturaFitxerImatge)
+	ON_UPDATE_COMMAND_UI(ID_TEXTURA_FITXER_IMATGE, &CEntornV3DView::OnUpdateTexturaFitxerImatge)
+	ON_COMMAND(ID_LLUMS_LLUM_AMBIENT, &CEntornV3DView::OnLlumsLlumAmbient)
+	ON_UPDATE_COMMAND_UI(ID_LLUMS_LLUM_AMBIENT, &CEntornV3DView::OnUpdateLlumsLlumAmbient)
+	ON_COMMAND(ID_LLUMS_LLUM0, &CEntornV3DView::OnLlumsLlum0)
+	ON_UPDATE_COMMAND_UI(ID_LLUMS_LLUM0, &CEntornV3DView::OnUpdateLlumsLlum0)
+	ON_COMMAND(ID_LLUMS_LLUM1, &CEntornV3DView::OnLlumsLlum1)
+	ON_UPDATE_COMMAND_UI(ID_LLUMS_LLUM1, &CEntornV3DView::OnUpdateLlumsLlum1)
+	ON_COMMAND(ID_LLUMS_LLUM2, &CEntornV3DView::OnLlumsLlum2)
+	ON_UPDATE_COMMAND_UI(ID_LLUMS_LLUM2, &CEntornV3DView::OnUpdateLlumsLlum2)
+	ON_COMMAND(ID_LLUMS_LLUM3, &CEntornV3DView::OnLlumsLlum3)
+	ON_UPDATE_COMMAND_UI(ID_LLUMS_LLUM3, &CEntornV3DView::OnUpdateLlumsLlum3)
+	ON_COMMAND(ID_LLUMS_LLUM4, &CEntornV3DView::OnLlumsLlum4)
+	ON_UPDATE_COMMAND_UI(ID_LLUMS_LLUM4, &CEntornV3DView::OnUpdateLlumsLlum4)
+	ON_COMMAND(ID_LLUMS_LLUM5, &CEntornV3DView::OnLlumsLlum5)
+	ON_UPDATE_COMMAND_UI(ID_LLUMS_LLUM5, &CEntornV3DView::OnUpdateLlumsLlum5)
+	ON_COMMAND(ID_SHADERS_SENSE, &CEntornV3DView::OnShadersSense)
+	ON_UPDATE_COMMAND_UI(ID_SHADERS_SENSE, &CEntornV3DView::OnUpdateShadersSense)
+	ON_COMMAND(ID_SHADER_GOURAUD, &CEntornV3DView::OnShaderGouraud)
+	ON_UPDATE_COMMAND_UI(ID_SHADER_GOURAUD, &CEntornV3DView::OnUpdateShaderGouraud)
+	ON_COMMAND(ID_SHADER_PHONG, &CEntornV3DView::OnShaderPhong)
+	ON_UPDATE_COMMAND_UI(ID_SHADER_PHONG, &CEntornV3DView::OnUpdateShaderPhong)
+	ON_COMMAND(ID_SHADER_LOAD_FILES, &CEntornV3DView::OnShaderLoadFiles)
+	ON_UPDATE_COMMAND_UI(ID_SHADER_LOAD_FILES, &CEntornV3DView::OnUpdateShaderLoadFiles)
+	ON_COMMAND(ID_OBJECTE_ESCENA_LOXODROMA, &CEntornV3DView::OnObjecteEscenaLoxodroma)
+	ON_UPDATE_COMMAND_UI(ID_OBJECTE_ESCENA_LOXODROMA, &CEntornV3DView::OnUpdateObjecteEscenaLoxodroma)
+	ON_COMMAND(ID_OBJECTE_PAISATGE, &CEntornV3DView::OnObjectePaisatge)
+	ON_UPDATE_COMMAND_UI(ID_OBJECTE_PAISATGE, &CEntornV3DView::OnUpdateObjectePaisatge)
+	ON_COMMAND(ID_PROJECCIO_ORTOGRAFICA, &CEntornV3DView::OnProjeccioOrtografica)
+	ON_UPDATE_COMMAND_UI(ID_PROJECCIO_ORTOGRAFICA, &CEntornV3DView::OnUpdateProjeccioOrtografica)
+	ON_COMMAND(ID_PROJECCIO_AXONOMETRICA, &CEntornV3DView::OnProjeccioAxonometrica)
+	ON_UPDATE_COMMAND_UI(ID_PROJECCIO_AXONOMETRICA, &CEntornV3DView::OnUpdateProjeccioAxonometrica)
+	ON_COMMAND(ID_OBJECTE_RESPALL, &CEntornV3DView::OnObjecteRespall)
+	ON_UPDATE_COMMAND_UI(ID_OBJECTE_RESPALL, &CEntornV3DView::OnUpdateObjecteRespall)
+
+	ON_COMMAND(ID_TRANSFORMA_QUATERNIONS, &CEntornV3DView::OnTransformaQuaternions)
+	ON_UPDATE_COMMAND_UI(ID_TRANSFORMA_QUATERNIONS, &CEntornV3DView::OnUpdateTransformaQuaternions)
+	ON_COMMAND(ID_TRANSFORMA_SLERP, &CEntornV3DView::OnTransformaSlerp)
+	ON_UPDATE_COMMAND_UI(ID_TRANSFORMA_SLERP, &CEntornV3DView::OnUpdateTransformaSlerp)
+	ON_COMMAND(ID_TRANSFORMA_LERP, &CEntornV3DView::OnTransformaLerp)
+	ON_UPDATE_COMMAND_UI(ID_TRANSFORMA_LERP, &CEntornV3DView::OnUpdateTransformaLerp)
+
+	END_MESSAGE_MAP()
 
 // Construcción o destrucción de CEntornV3DView
 
@@ -497,6 +505,12 @@ CEntornV3DView::CEntornV3DView() noexcept
 
 // Entorn V3D. QUATERNIONS:  Animació de cossos rígids per QUATERNIONS. Inicialització de variables
 	rotaQ = false;		animaQ = false;		np_InQ = 0;
+
+	t_Q = 0.0;
+	inc_tQ = 1.0 / (double)NFRAMES_Q;
+	i_keyf = 0;
+	slerpQ = true;	
+
 	for (i = 0; i < MAX_KEYFRAMES_Q; i++)
 	{	keyf_Rota[i].x = 0;	keyf_Rota[i].y = 0;	keyf_Rota[i].z = 0;
 		keyf_Tras[i].x = 0;	keyf_Tras[i].y = 0;	keyf_Tras[i].z = 0;
@@ -536,6 +550,7 @@ CEntornV3DView::CEntornV3DView() noexcept
 // Entorn V3D: Definir desplegable per a Full Screen
 	ContextMenu = new CMenu();
 	if (!ContextMenu->LoadMenu(IDR_MENU_WINDOW))	AfxMessageBox(_T("Fail to create context menu"));
+
 }
 
 CEntornV3DView::~CEntornV3DView()
@@ -2690,8 +2705,12 @@ void CEntornV3DView::Teclat_TransRota(UINT nChar, UINT nRepCnt)
 		if (TG.VRota.y < 0.0f) TG.VRota.y += 360.0f;
 		// Entorn V3D. QUATERNIONS: Definir nou angle rotació Y com a quaternió (angleQ) i multiplicar-lo per qT --> qT=angleQ*qT.- PENDENT DE FER
 		if (rotaQ) {	// TO DO. PENDENT DE FER.
-
-					}
+			angle -= nRepCnt * fact_Rota;
+			while (angle < 0.0f) angle += 360.0f;
+			EixAngleToQuat(0.0, 1.0, 0.0, angle, angleQ);
+			QuatMul(angleQ, qT, qT);
+			QuatToMatrix(qT, QMatrix);
+		}
 		break;
 
 		// Tecla cursor esquerra ('4')
@@ -2700,8 +2719,12 @@ void CEntornV3DView::Teclat_TransRota(UINT nChar, UINT nRepCnt)
 		if (TG.VRota.y < 0.0f) TG.VRota.y += 360.0f;
 		// Entorn V3D. QUATERNIONS: Definir nou angle rotació Y com a quaternió (angleQ) i multiplicar-lo per qT --> qT=angleQ*qT.- PENDENT DE FER
 		if (rotaQ) {	// TO DO. PENDENT DE FER.
-
-					}
+			angle -= nRepCnt * fact_Rota;
+			while (angle < 0.0f) angle += 360.0f;
+			EixAngleToQuat(0.0, 1.0, 0.0, angle, angleQ);
+			QuatMul(angleQ, qT, qT);
+			QuatToMatrix(qT, QMatrix);
+		}
 		break;
 
 	// Tecla cursor dret ('6') - NUMERIC PAD
@@ -2710,8 +2733,12 @@ void CEntornV3DView::Teclat_TransRota(UINT nChar, UINT nRepCnt)
 		if (TG.VRota.y >= 360.0f) TG.VRota.y -= 360.0f;
 		// Entorn V3D. QUATERNIONS: Definir nou angle rotació Y com a quaternió (angleQ) i multiplicar-lo per qT --> qT=angleQ*qT. - PENDENT DE FER
 		if (rotaQ) {	// TO DO. PENDENT DE FER
-
-					}
+			angle += nRepCnt * fact_Rota;
+			while (angle >= 360.0f) angle -= 360.0f;
+			EixAngleToQuat(0.0, 1.0, 0.0, angle, angleQ);
+			QuatMul(angleQ, qT, qT);
+			QuatToMatrix(qT, QMatrix);
+		}
 		break;
 
 	// Tecla cursor dret ('6')
@@ -2720,8 +2747,12 @@ void CEntornV3DView::Teclat_TransRota(UINT nChar, UINT nRepCnt)
 		if (TG.VRota.y >= 360.0f) TG.VRota.y -= 360.0f;
 		// Entorn V3D. QUATERNIONS: Definir nou angle rotació Y com a quaternió (angleQ) i multiplicar-lo per qT --> qT=angleQ*qT. - PENDENT DE FER
 		if (rotaQ) {	// TO DO. PENDENT DE FER
-
-					}
+			angle += nRepCnt * fact_Rota;
+			while (angle >= 360.0f) angle -= 360.0f;
+			EixAngleToQuat(0.0, 1.0, 0.0, angle, angleQ);
+			QuatMul(angleQ, qT, qT);
+			QuatToMatrix(qT, QMatrix);
+		}
 		break;
 
 	// Tecla HOME ('7') - NUMERIC PAD
@@ -2730,8 +2761,12 @@ void CEntornV3DView::Teclat_TransRota(UINT nChar, UINT nRepCnt)
 		if (TG.VRota.z >= 360.0f) TG.VRota.z -= 360.0f;
 		// Entorn V3D. QUATERNIONS: Definir nou angle rotació Z com a quaternió (angleQ) i multiplicar-lo per qT --> qT=angleQ*qT. - PENDENT DE FER
 		if (rotaQ) {	// TO DO: PENDENT DE FER
-
-					}
+			angle += nRepCnt * fact_Rota;
+			while (angle >= 360.0f) angle -= 360.0f;
+			EixAngleToQuat(0.0, 0.0, 1.0, angle, angleQ);
+			QuatMul(angleQ, qT, qT);
+			QuatToMatrix(qT, QMatrix);
+		}
 		break;
 
 	// Tecla HOME ('7')
@@ -2740,8 +2775,12 @@ void CEntornV3DView::Teclat_TransRota(UINT nChar, UINT nRepCnt)
 		if (TG.VRota.z >= 360.0f) TG.VRota.z -= 360.0f;
 		// Entorn V3D. QUATERNIONS: Definir nou angle rotació Z com a quaternió (angleQ) i multiplicar-lo per qT --> qT=angleQ*qT. - PENDENT DE FER
 		if (rotaQ) {	// TO DO. PENDENT DE FER
-
-					}
+			angle += nRepCnt * fact_Rota;
+			while (angle >= 360.0f) angle -= 360.0f;
+			EixAngleToQuat(0.0, 0.0, 1.0, angle, angleQ);
+			QuatMul(angleQ, qT, qT);
+			QuatToMatrix(qT, QMatrix);
+		}
 		break;
 
 	// Tecla END ('1') - NUMERIC PAD
@@ -2750,8 +2789,12 @@ void CEntornV3DView::Teclat_TransRota(UINT nChar, UINT nRepCnt)
 		if (TG.VRota.z < 0.0f) TG.VRota.z += 360.0f;
 		// Entorn V3D. QUATERNIONS: Definir nou angle rotació Z com a quaternió (angleQ) i multiplicar-lo per qT --> qT=angleQ*qT. - PENDENT DE FER
 		if (rotaQ) {	// TO DO. PENDENT DE FER
-
-					}
+			angle -= nRepCnt * fact_Rota;
+			while (angle < 0.0f) angle += 360.0f;
+			EixAngleToQuat(0.0, 0.0, 1.0, angle, angleQ);
+			QuatMul(angleQ, qT, qT);
+			QuatToMatrix(qT, QMatrix);
+		}
 		break;
 
 	// Tecla END ('1')
@@ -2760,8 +2803,12 @@ void CEntornV3DView::Teclat_TransRota(UINT nChar, UINT nRepCnt)
 		if (TG.VRota.z < 0.0f) TG.VRota.z += 360.0f;
 		// Entorn V3D. QUATERNIONS: Definir nou angle rotació Z com a quaternió (angleQ) i multiplicar-lo per qT --> qT=angleQ*qT. - PENDENT DE FER
 		if (rotaQ) {	// TO DO. PENDENT DE FER
-
-					}
+			angle -= nRepCnt * fact_Rota;
+			while (angle < 0.0f) angle += 360.0f;
+			EixAngleToQuat(0.0, 0.0, 1.0, angle, angleQ);
+			QuatMul(angleQ, qT, qT);
+			QuatToMatrix(qT, QMatrix);
+		}
 		break;
 
 	// Tecla PgUp ('9') - NUMERIC PAD
@@ -2791,44 +2838,64 @@ void CEntornV3DView::Teclat_TransRota(UINT nChar, UINT nRepCnt)
 	// Entorn V3D. QUATERNIONS: Tecla F5 (Activar animació cossos rígids per QUATERNIONS) -> PENDENT DE FER
 	case VK_F5:
 		if (rotaQ) { // TO DO. PENDENT DE FER
-
-					}
+			if (np_InQ >= 2) {
+				animaQ = true;
+				t_Q = 0.0;
+				inc_tQ = 1.0 / (double)NFRAMES_Q;
+				i_keyf = 0;
+				QuatCopy(keyf_Quat[0], qI);
+				QuatCopy(keyf_Quat[1], qF);
+				QuatSlerp(qI, qF, (GLfloat)t_Q, qT);
+				QuatToMatrix(qT, QMatrix);
+				SetTimer(WM_TIMER, 2, NULL);
+			}
+		}
 		break;
 
 		// Entorn V3D. QUATERNIONS: Tecla Pausa (Activar/parar animació cossos rígids per QUATERNIONS) -> PENDENT DE FER
 	case VK_PAUSE:
 		if (rotaQ) {	// TO DO. PENDENT DE FER
-
-					}
+			if (np_InQ >= 2) {
+				animaQ = !animaQ;
+				if (animaQ) SetTimer(WM_TIMER, 10, NULL);
+				else KillTimer(WM_TIMER);
+			}
+		}
 		break;
 
 		// Entorn V3D. QUATERNIONS: Tecla End (Para animació i inicialitzar vector Keyframes - PENDENT DE FER
 	case VK_END:
 		if (rotaQ) {	// TO DO. PENDENT DE FER
-
-					}
+			animaQ = false;
+			KillTimer(WM_TIMER);
+			np_InQ = 0;
+			t_Q = 0.0;
+			i_keyf = 0;
+			qT.w = 1.0; qT.x = 0.0; qT.y = 0.0; qT.z = 0.0;
+			QuatToMatrix(qT, QMatrix);
+		}
 		break;
 
 		// Entorn V3D. QUATERNIONS:  Tecla F3 (Accelerar animació cossos rígids per QUATERNIONS) - PENDENT DE FER (ADDICIONAL)
 	case VK_F3:
-		if (rotaQ) {	// TO DO. PENDENT DE FER (ADDICIONAL)
-
-					}
+		if (rotaQ && fabs(inc_tQ) * 2.0 <= 0.5) // TO Do. PENDENT DE FER (ADDICIONAL)
+			inc_tQ *= 2.0;
 		break;
 
 		// Entorn V3D. QUATERNIONS: Tecla F4 (Desaccelerar animació cossos rígids per QUATERNIONS) - PENDENT DE FER (ADDICIONAL)
 	case VK_F4:
-		if (rotaQ) {	// TO Do. PENDENT DE FER (ADDICIONAL)
-
-					}
+		if (rotaQ && fabs(inc_tQ) / 2.0 >= 0.001) // TO Do. PENDENT DE FER (ADDICIONAL)
+			inc_tQ /= 2.0;
 		break;
 
 	// Tecla Insert: Acumular transformacions Geomètriques (variable TG) i de pan en variables fixes (variable TGF)
 	case VK_INSERT:
 		// Entorn V3D. QUATERNIONS: Fixar els Quaternions en els keyframes (animació cossos rígids per QUATERNIONS)
 		if (rotaQ) { // TO DO. PENDENT DE FER
-
-				}
+			if (np_InQ >= MAX_KEYFRAMES_Q) np_InQ = 0;
+			QuatCopy(qT, keyf_Quat[np_InQ]);
+			np_InQ++;
+		}
 		else {
 			TGF.VScal.x *= TG.VScal.x;	TGF.VScal.y *= TG.VScal.y; TGF.VScal.z *= TG.VScal.z;
 			if (TGF.VScal.x > 8192.0)	TGF.VScal.x = 8192.0;		if (TG.VScal.x < 0.125) TG.VScal.x = 0.125;
@@ -2852,6 +2919,9 @@ void CEntornV3DView::Teclat_TransRota(UINT nChar, UINT nRepCnt)
 	case VK_NUMPAD0: //'5':
 		// Entorn V3D. QUATERNIONS: Fixar els Quaternions en els keyframes (animació cossos rígids per QUATERNIONS)
 		if (rotaQ) { // PENDENT DE FER
+			if (np_InQ >= MAX_KEYFRAMES_Q) np_InQ = 0;
+			QuatCopy(qT, keyf_Quat[np_InQ]);
+			np_InQ++;
 		}
 		else {
 			TGF.VScal.x *= TG.VScal.x;	TGF.VScal.y *= TG.VScal.y; TGF.VScal.z *= TG.VScal.z;
@@ -2876,8 +2946,10 @@ void CEntornV3DView::Teclat_TransRota(UINT nChar, UINT nRepCnt)
 	case '0':
 		// Entorn V3D. QUATERNIONS: Fixar els Quaternions en els keyframes (animació cossos rígids per QUATERNIONS)
 		if (rotaQ) { // TO DO. PENDENT DE FER
-
-					}
+			if (np_InQ >= MAX_KEYFRAMES_Q) np_InQ = 0;
+			QuatCopy(qT, keyf_Quat[np_InQ]);
+			np_InQ++;
+		}
 		else {
 			TGF.VScal.x *= TG.VScal.x;	TGF.VScal.y *= TG.VScal.y; TGF.VScal.z *= TG.VScal.z;
 			if (TGF.VScal.x > 8192.0) TGF.VScal.x = 8192.0;			if (TG.VScal.x < 0.125) TG.VScal.x = 0.125;
@@ -2901,8 +2973,10 @@ void CEntornV3DView::Teclat_TransRota(UINT nChar, UINT nRepCnt)
 	case '5':
 		// Entorn V3D. QUATERNIONS: Fixar els Quaternions en els keyframes (animació cossos rígids per QUATERNIONS)
 		if (rotaQ) { // TO DO. PENDENT DE FER
-		
-					}
+			if (np_InQ >= MAX_KEYFRAMES_Q) np_InQ = 0;
+			QuatCopy(qT, keyf_Quat[np_InQ]);
+			np_InQ++;
+		}
 		else {
 			TGF.VScal.x *= TG.VScal.x;	TGF.VScal.y *= TG.VScal.y; TGF.VScal.z *= TG.VScal.z;
 			if (TGF.VScal.x > 8192.0) TGF.VScal.x = 8192.0;			if (TG.VScal.x < 0.125) TG.VScal.x = 0.125;
@@ -2968,6 +3042,29 @@ void CEntornV3DView::Teclat_TransRota(UINT nChar, UINT nRepCnt)
 	case VK_SPACE:
 		rota = !rota;
 		trasl = !trasl;
+		break;
+
+
+	// Funcions de Pausar i Parar la animació
+	case VK_F7:
+		if (rotaQ) {
+			if (np_InQ >= 2) {
+				animaQ = !animaQ;
+				if (animaQ) SetTimer(WM_TIMER, 10, NULL);
+				else KillTimer(WM_TIMER);
+			}
+		}
+		break;
+	case VK_F8:
+		if (rotaQ) {
+			animaQ = false;
+			KillTimer(WM_TIMER);
+			np_InQ = 0;
+			t_Q = 0.0;
+			i_keyf = 0;
+			qT.w = 1.0; qT.x = 0.0; qT.y = 0.0; qT.z = 0.0;
+			QuatToMatrix(qT, QMatrix);
+		}
 		break;
 
 	default:
@@ -3704,11 +3801,77 @@ void CEntornV3DView::OnTimer(UINT_PTR nIDEvent)
 		InvalidateRect(NULL, false);
 	}
 // EntornV3D. QUATERNIONS: Animació Objecte Rígid per Quaternions
+	/*
 	else if (animaQ) {	// CAL FER: Càlcul del nou quaternió per a l'orientació de l'objecte.
+
+		t_Q += inc_tQ;
+		if (t_Q >= 1.0) {
+			t_Q = 0.0;
+			i_keyf++;
+			if (i_keyf >= np_InQ - 1) {
+				i_keyf = 0; // Reinicia el cicle des del primer keyframe
+			}
+			QuatCopy(keyf_Quat[i_keyf], qI);
+			QuatCopy(keyf_Quat[i_keyf + 1], qF);
+		}
+		QuatSlerp(qI, qF, (GLfloat)t_Q, qT);
+		QuatToMatrix(qT, QMatrix);	
 
 		// Crida a OnPaint() per redibuixar l'escena
 		InvalidateRect(NULL, false);
 	}
+	*/
+
+
+	// EntornV3D. QUATERNIONS: Animació Objecte Rígid per Quaternions
+	else if (rotaQ && animaQ) {
+		// 1. Calcular el quaternió interpolat segons el mode (SLERP o LERP)
+		if (slerpQ)
+			QuatSlerp(qI, qF, (GLfloat)t_Q, qT);
+		else
+			QuatLerp(qI, qF, (GLfloat)t_Q, qT);
+
+		// 2. Convertir a matriu 4x4 per al pipeline d'OpenGL
+		QuatToMatrix(qT, QMatrix);
+
+		// 3. Actualitzar el paràmetre t i gestionar el canvi de tram o de sentit
+		t_Q += inc_tQ;
+
+		if (t_Q >= 1.0) {
+			if (i_keyf < np_InQ - 2) {
+				// Passem al següent tram (ex: de q0->q1 a q1->q2)
+				i_keyf++;
+				t_Q = 0.0;
+				QuatCopy(keyf_Quat[i_keyf], qI);
+				QuatCopy(keyf_Quat[i_keyf + 1], qF);
+			}
+			else {
+				// Hem arribat a l'últim keyframe: invertim el sentit
+				t_Q = 1.0;
+				inc_tQ = -inc_tQ;
+			}
+		}
+		else if (t_Q <= 0.0) {
+			if (i_keyf > 0) {
+				// Reculem al tram anterior (ex: de q2->q1 a q1->q0)
+				i_keyf--;
+				t_Q = 1.0;
+				QuatCopy(keyf_Quat[i_keyf], qI);
+				QuatCopy(keyf_Quat[i_keyf + 1], qF);
+			}
+			else {
+				// Hem tornat al primer keyframe: invertim el sentit
+				t_Q = 0.0;
+				inc_tQ = -inc_tQ;
+			}
+		}
+
+		// 4. Redibuixar l'escena
+		InvalidateRect(NULL, false);
+	}
+
+
+
 // EntornV3D. LOXODROMA: Animació de les càmeres associades als Triedres de Darboux i Frenet
 	else if ((camera == CAM_LOXODROMA_TDARBOUX) && animaCamLxd)
 	{//PASSOS:
@@ -5853,4 +6016,42 @@ void CEntornV3DView::OnUpdateProjeccioAxonometrica(CCmdUI* pCmdUI)
 	// TODO: Agregue aquí su código de controlador de IU para actualización de comandos
 	if (projeccio == ORTO) pCmdUI->SetCheck(1);
 	else pCmdUI->SetCheck(0);
+}
+
+// Funcions de la segona practica:
+
+
+
+void CEntornV3DView::OnTransformaQuaternions()
+{
+	rotaQ = !rotaQ;
+
+	// Crida a OnPaint() per redibuixar l'escena
+	InvalidateRect(NULL, false);
+}
+
+void CEntornV3DView::OnUpdateTransformaQuaternions(CCmdUI* pCmdUI)
+{
+	if (rotaQ) pCmdUI->SetCheck(1);
+	else pCmdUI->SetCheck(0);
+}
+
+void CEntornV3DView::OnTransformaSlerp()
+{
+	slerpQ = true;
+}
+
+void CEntornV3DView::OnUpdateTransformaSlerp(CCmdUI* pCmdUI)
+{
+	pCmdUI->SetCheck(slerpQ);
+}
+
+void CEntornV3DView::OnTransformaLerp()
+{
+	slerpQ = false;
+}
+
+void CEntornV3DView::OnUpdateTransformaLerp(CCmdUI* pCmdUI)
+{
+	pCmdUI->SetCheck(!slerpQ);
 }

@@ -184,6 +184,10 @@ public:
 	bool rotaQ;				// Booleana que verifica si les rotacions es fan per Quaternions.
 	int np_InQ;				// Controla el número de keyframes entrats.
 	bool animaQ;			// Booleana que controla si l'animació rígida és activa (TRUE) o no (FALSE).
+
+	bool slerpQ;			// true = SLERP, false = LERP
+
+
 	CPunt3D keyf_Rota[MAX_KEYFRAMES_Q]; // Estructura que guarda fins a 3 keyframes d'orientació de l'objecte rígid
 	//	en angles d'Euler. Es graben amb la tecla INSERT.
 	GL_Quat keyf_Quat[MAX_KEYFRAMES_Q]; // Estructura que guarda fins a 3 keyframes d'orientació de l'objecte rígid
@@ -194,6 +198,11 @@ public:
 	GL_Quat qI, qF, qT;		// Quaternions inicial (qI), final (qF) i intermig (qT) del
 	//	    moviment d'objectes rígids.
 	GLdouble QMatrix[16];	// Matriu de rotació corresponent a un quaternió.
+
+
+	double t_Q;			// Parametre de la interpolació
+	double inc_tQ;		// Increment de t per frame
+	int i_keyf;			// Index del keyframe inicial al tram actual
 
 /* Entorn V3D.ESCENA: Definició variables animació ESCENA (CATMULL-ROM, BSPLINE o LOXODROMA)
 		float t;				// Paràmetre t de la corba.
@@ -446,6 +455,14 @@ public:
 	afx_msg void OnUpdateProjeccioAxonometrica(CCmdUI* pCmdUI);
 	afx_msg void OnObjecteRespall();
 	afx_msg void OnUpdateObjecteRespall(CCmdUI* pCmdUI);
+
+	afx_msg void OnTransformaQuaternions();
+	afx_msg void OnUpdateTransformaQuaternions(CCmdUI* pCmdUI);
+	afx_msg void OnTransformaSlerp();
+	afx_msg void OnUpdateTransformaSlerp(CCmdUI* pCmdUI);
+	afx_msg void OnTransformaLerp();
+	afx_msg void OnUpdateTransformaLerp(CCmdUI* pCmdUI);
+
 };
 
 #ifndef _DEBUG  // Versión de depuración en EntornV3DView.cpp

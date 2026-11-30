@@ -190,7 +190,12 @@
 #define ID_OBJECTE_ESCENA_LOXODROMA     32864
 #define ID_PROJECCIO_ORTOGRAFICA        32866
 #define ID_PROJECCIO_AXONOMETRICA       32868
+
+
 #define ID_OBJECTE_RESPALL              32869
+#define ID_TRANSFORMA_QUATERNIONS       32870
+#define ID_TRANSFORMA_LERP              32871
+#define ID_TRANSFORMA_SLERP             32872
 
 // Next default values for new objects
 // 

@@ -1571,23 +1571,150 @@ void Cabina()
 // FI OBJECTE TIE: FETS PER ALUMNES -----------------------------------------------------------------
 
 // INICI OBJECTE RESPALL: PRACTICA 2 --------------------------------------------------------------
-void cepillo() {
+/*
+void cepillo()
+{
+	glPushMatrix();
 	glEnable(GL_BLEND);
 	glBlendFunc(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA);
 	mango();
 	cabeza();
-	glDisable(GL_BLEND);
 	cerdas();
-}
-void mango() {
-	// Part inferior
-	glPushMatrix();
-	glColor4f(1.0f, 1.0f, 1.0f, 0.5f);
-	glTranslated(0.0f, 0.0f, 0.0f);
-	glRotated(0.0f, 0.0f, 0.0f, 0.0f);
-	glScaled(0.5f, 1.5f, 10.0f);
-	glutSolidCube(1.0f);
+	glDisable(GL_BLEND);
 	glPopMatrix();
 }
-void cabeza() {}
-void cerdas() {}
+
+void mango()
+{
+	// Part ample
+	glPushMatrix();
+	glColor3f(1.0f, 1.0f, 1.0f);
+	glTranslated(0.0, 0.0, -2.75);
+	glScaled(1.1, 0.55, 10.5);
+	glutSolidCube(1.0);
+	glPopMatrix();
+
+	// Part estreta
+	glPushMatrix();
+	glColor3f(1.0f, 1.0f, 1.0f);
+	glTranslated(0.0, 0.0, 3.75);
+	glScaled(0.65, 0.35, 2.5);
+	glutSolidCube(1.0);
+	glPopMatrix();
+}
+
+void cabeza()
+{	
+	glPushMatrix();
+	glColor3f(1.0f, 1.0f, 1.0f);
+	glTranslated(0.0, 0.0, 6.5);
+	glScaled(1.5, 0.35, 3.0);
+	glutSolidCube(1.0);
+	glPopMatrix();
+}
+
+void cerdas()
+{
+	glColor3f(1.0f, 1.0f, 1.0f);
+	for (int i = 0; i < 12; i++) {
+		for (int j = 0; j < 5; j++) {
+			glPushMatrix();
+			glTranslated(-0.50 + j * 0.25, 0.175, 5.25 + i * (2.5 / 11.0));
+			glRotated(-90.0, 1.0, 0.0, 0.0);
+			gluCilindre(0.055, 0.04675, 0.8, 10, 2);
+			glPopMatrix();
+		}
+	}
+}
+*/
+
+
+
+//OBJECTE: RESPALL DE DENTS
+void cepillo() {
+	glTranslatef(0.0f, 0.0f, -4.0f);
+	cerdas();
+	glEnable(GL_BLEND);
+	glBlendFunc(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA);
+	glDepthMask(GL_FALSE);
+	cabeza();
+	mango();
+	glDepthMask(GL_TRUE);
+	glDisable(GL_BLEND);
+}
+
+void cabeza() {
+	glColor4f(0.05f, 0.35f, 0.90f, 0.65f);
+
+	glPushMatrix();
+	glTranslatef(0.0f, 0.0f, 7.0f);
+	glScalef(0.2f, 0.6f, 1.6f);
+	glutSolidCube(1.0);
+	glPopMatrix();
+
+	glPushMatrix();
+	glTranslatef(0.0f, 0.0f, 7.8f);
+	glScalef(0.2f, 0.6f, 0.4f);
+	glutSolidSphere(0.5, 16, 16);
+	glPopMatrix();
+
+	glPushMatrix();
+	glTranslatef(0.0f, 0.0f, 6.2f);
+	glScalef(0.2f, 0.6f, 0.4f);
+	glutSolidSphere(0.5, 16, 16);
+	glPopMatrix();
+}
+
+void mango() {
+	glColor4f(0.05f, 0.35f, 0.90f, 0.65f);
+
+	glPushMatrix();
+	glTranslatef(0.0f, 0.0f, 5.6f);
+	glScalef(0.15f, 0.3f, 1.2f);
+	glutSolidCube(1.0);
+	glPopMatrix();
+
+	glPushMatrix();
+	glTranslatef(0.0f, 0.0f, 4.8f);
+	glScalef(0.18f, 0.45f, 0.4f);
+	glutSolidCube(1.0);
+	glPopMatrix();
+
+	glPushMatrix();
+	glTranslatef(0.0f, 0.0f, 2.4f);
+	glScalef(0.2f, 0.5f, 4.4f);
+	glutSolidCube(1.0);
+	glPopMatrix();
+
+	glPushMatrix();
+	glTranslatef(0.0f, 0.0f, 0.2f);
+	glScalef(0.2f, 0.5f, 0.4f);
+	glutSolidSphere(0.5, 16, 16);
+	glPopMatrix();
+
+	glColor4f(0.25f, 0.55f, 1.0f, 0.85f);
+	for (int i = 0; i < 10; i++) {
+		glPushMatrix();
+		glTranslatef(0.1f, 0.0f, 3.4f + i * 0.12f);
+		glScalef(0.03f, 0.35f, 0.05f);
+		glutSolidCube(1.0);
+		glPopMatrix();
+	}
+}
+
+void cerdas() {
+	glColor3f(0.95f, 0.95f, 0.97f);
+
+	for (float y = -0.15f; y <= 0.16f; y += 0.075f) {
+		for (float z = 6.3f; z <= 7.75f; z += 0.10f) {
+			if ((y < -0.1f || y > 0.1f) && (z < 6.4f || z > 7.65f)) continue;
+
+			glPushMatrix();
+			glTranslatef(0.35f, y, z);
+			glScalef(0.45f, 0.045f, 0.045f);
+			glutSolidCube(1.0);
+			glPopMatrix();
+		}
+	}
+}
+// FI OBJECTE: RESPALL DE DENTS
