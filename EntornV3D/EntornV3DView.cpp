@@ -508,11 +508,11 @@ CEntornV3DView::CEntornV3DView() noexcept
 
 	t_Q = 0.0;
 	inc_tQ = 1.0 / (double)NFRAMES_Q;
-	i_keyf = 0;
+	i_keyf = 0;	
 	slerpQ = true;	
 
 	for (i = 0; i < MAX_KEYFRAMES_Q; i++)
-	{	keyf_Rota[i].x = 0;	keyf_Rota[i].y = 0;	keyf_Rota[i].z = 0;
+	{	keyf_Rota[i].x = 0;	keyf_Rota[i].y = 0;	keyf_Rota[i].z =	 0;
 		keyf_Tras[i].x = 0;	keyf_Tras[i].y = 0;	keyf_Tras[i].z = 0;
 		keyf_Quat[i].w = 0.0f;	keyf_Quat[i].y = 0.0f;	keyf_Quat[i].y = 0.0f; keyf_Quat[i].z = 0.0f;
 	}
@@ -2857,7 +2857,7 @@ void CEntornV3DView::Teclat_TransRota(UINT nChar, UINT nRepCnt)
 		if (rotaQ) {	// TO DO. PENDENT DE FER
 			if (np_InQ >= 2) {
 				animaQ = !animaQ;
-				if (animaQ) SetTimer(WM_TIMER, 10, NULL);
+				if (animaQ) SetTimer(WM_TIMER, 2, NULL);
 				else KillTimer(WM_TIMER);
 			}
 		}
@@ -3050,7 +3050,7 @@ void CEntornV3DView::Teclat_TransRota(UINT nChar, UINT nRepCnt)
 		if (rotaQ) {
 			if (np_InQ >= 2) {
 				animaQ = !animaQ;
-				if (animaQ) SetTimer(WM_TIMER, 10, NULL);
+				if (animaQ) SetTimer(WM_TIMER, 2, NULL);
 				else KillTimer(WM_TIMER);
 			}
 		}
@@ -3435,7 +3435,7 @@ void CEntornV3DView::OnLButtonUp(UINT nFlags, CPoint point)
 			else m_EsfeIncEAvall.beta = 0.01;
 		}
 		if ((m_EsfeIncEAvall.R == 0.0) && (m_EsfeIncEAvall.alfa == 0.0) && (m_EsfeIncEAvall.beta == 0.0)) KillTimer(WM_TIMER);
-		else SetTimer(WM_TIMER, 10, NULL);
+		else SetTimer(WM_TIMER, 2, NULL);
 	}
 
 	CView::OnLButtonUp(nFlags, point);
